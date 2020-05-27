@@ -11,6 +11,6 @@ Most of the practicals will work just fine without ant additional instructions, 
 
 Practical 12:
 You need sqlexpress or mssqlserver installed in your PC.
-You need ASPState database created to execute this practical. Script to create this database will be available in "C:\Windows\Microsoft.NET\Framework\v4.0.30319\InstallSqlState.sql".
+You need ASPState database created to execute this practical. Script to create this database will be available in "C:\Windows\Microsoft.NET\Framework\**v4.0.30319**\InstallSqlState.sql".
 You may have different version of framework and the folder name will be as per your version(for me current version is v4.0.30319)
 You need to specify appropriate connection string without "database" field in the config file.
